@@ -1,118 +1,119 @@
-<!-- 🎨 HEADER WITH GRADIENT BACKGROUND -->
+<!-- HEADER -->
 <div align="center">
-  <!-- Color scheme updated to deep futuristic dark mode and cyan[cite: 4] -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0f172a,06b6d4,0f172a&height=250&section=header&text=Hi%20there,%20I'm%20Dhanush%20A!&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Cloud-Native%20Engineer%20%7C%20DevOps%20%7C%20Full-Stack&descAlignY=55&descSize=20" alt="Dhanush Header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:06b6d4,100:7c3aed&height=260&section=header&text=Dhanush%20A&fontSize=72&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Cloud-Native%20%7C%20DevOps%20%7C%20Full-Stack&descAlignY=58&descSize=20" alt="Dhanush A - Cloud-Native, DevOps and Full-Stack" width="100%" />
 </div>
 
-<!-- ⌨️ TYPING ANIMATION -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=06B6D4&center=true&vCenter=true&width=500&lines=Cloud-Native+Engineer+%E2%98%81%EF%B8%8F;DevOps+Automation+Specialist+%F0%9F%9A%80;Full-Stack+MERN+Developer+%F0%9F%92%BB;AI+%26+ML+Integration+%F0%9F%A4%96" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=06B6D4&center=true&vCenter=true&width=600&lines=I+build+full-stack+apps;I+ship+them+with+Docker+and+Kubernetes;I+automate+infrastructure+with+Terraform;MCA+Graduate+2026+%7C+Open+to+Opportunities" alt="What I do" />
 </p>
 
-<!-- 👤 BIO SECTION -->
 <p align="center">
-  🔭 I am an <b>MCA graduate (2026)</b> and <b>Cloud-Native / DevOps Engineer</b> bridging the gap between scalable infrastructure, full-stack web applications, and machine learning integrations<br><br>
-  🏢 <b>Experience:</b> DevOps Intern @ <i>Rooman Technologies</i> (Score: 100/100) | Full-Stack Intern @ <i>Encode Data Tech</i><br>
-  ⚙️ <b>Specialization:</b> Designing declarative, self-healing cloud architectures using <b>Terraform, Kubernetes (K3s), Docker, and ArgoCD (GitOps)</b><br>
-  🏆 <b>Certifications:</b> "Outstanding" (O) Grade virtual internships from <b>Google</b> & <b>AWS</b>, alongside Elite Gold certifications in Cloud Computing and Research Methodologies
+  <a href="https://dhanush-portfolio-ashy.vercel.app/"><img src="https://img.shields.io/badge/Explore_My_Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/dhanush-a-02a806294"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:adhanush596@gmail.com"><img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+---
+
+## 👨‍💻 About Me
+
+```yaml
+name: Dhanush A
+education: MCA (2026) - Srinivas Institute of Technology
+location: Mangaluru, Karnataka | Open to Relocation
+experience:
+  - Web & App Developer @ PrimePro.ai
+  - DevOps Intern @ Rooman Technologies
+  - Full-Stack Development Intern @ Encode Data Tech
+focus: [Cloud-Native, DevOps, MERN, AI Integration]
+```
+
+## 🚀 Featured Projects
+
+> Click a project to open it.
+
+<details open>
+<summary><b>🏗️ MERN GitOps CI/CD Pipeline</b></summary>
 <br>
 
-<!-- 🚀 FEATURED PROJECTS -->
-<h3 align="center">🚀 Featured Projects</h3>
-<div align="center">
-  <table>
-    <tr>
-      <td width="33%" align="center">
-        <b>🏗️ MERN GitOps CI/CD Pipeline</b><br><br>
-        <i>Production-grade full-stack app with automated GitOps deployment & vulnerability scanning.</i><br><br>
-        <img src="https://img.shields.io/badge/-TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" /> <img src="https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" /><br><br>
-        <a href="https://github.com/Dhanush596/devstream-app.git"><b>🔗 View Repository</b></a>
-      </td>
-      <td width="33%" align="center">
-        <b>🧠 Mental Health Stress Detector</b><br><br>
-        <i>Full-stack ML web application delivering real-time predictive stress indicators via REST APIs.</i><br><br>
-        <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" /> <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white" /><br><br>
-        <a href="https://github.com/Dhanush596/mental-health-monitor.git"><b>🔗 View Repository</b></a>
-      </td>
-      <td width="33%" align="center">
-        <b>📚 AI-Powered Study Assistant</b><br><br>
-        <i>Automated text preprocessing and summarization engine using Natural Language Processing.</i><br><br>
-        <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/-NLP-00C7B7?style=flat-square&logo=data-science&logoColor=white" /> <img src="https://img.shields.io/badge/-Scikit_Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" /><br><br>
-        <a href="https://github.com/Dhanush596/MCAProject.git"><b>🔗 View Repository</b></a>
-      </td>
-    </tr>
-  </table>
-</div>
+Automated GitOps delivery of a containerized MERN app to K3s on AWS EC2, with Trivy vulnerability scanning and ArgoCD rollbacks.
 
+```mermaid
+flowchart LR
+  A[Git Push] --> B[GitHub Actions]
+  B --> C[Trivy Scan]
+  C --> D[Docker Image]
+  D --> E[ArgoCD]
+  E --> F[K3s on AWS EC2]
+```
+
+<a href="https://github.com/Dhanush596/devstream-app"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="GitOps repository" /></a>
+</details>
+
+<details>
+<summary><b>📚 AI-Powered Study Assistant</b></summary>
 <br>
 
-<!-- 🛠️ CATEGORIZED TECH STACK -->
-<h3 align="center">🛠️ Tech Stack & Tools</h3>
+Upload your notes and get summaries, explanations and Q&A. Built with React, Flask, Gemini API, Tesseract OCR and spaCy.
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="130">
-        <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="35"> <br>
-        <b>Languages</b>
-      </td>
-      <td>
-        <!-- Includes Python, JavaScript, TypeScript, Java, C, C#[cite: 4] -->
-        <img src="https://skillicons.dev/icons?i=java,python,cpp,cs,js,ts,html,css" alt="Languages" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="130">
-        <img src="https://media.giphy.com/media/ln7z2eWriiQAllfVcn/giphy.gif" width="35"> <br>
-        <b>MERN & Web</b>
-      </td>
-      <td>
-        <!-- Includes MERN Stack, Vite, PHP, MySQL[cite: 4] -->
-        <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,nextjs,vite,php,mysql" alt="MERN Stack" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="130">
-        <img src="https://media.giphy.com/media/IdyHPMy8OeZIjsTuWt/giphy.gif" width="35"> <br>
-        <b>Cloud & DevOps</b>
-      </td>
-      <td>
-        <!-- Includes Terraform, Ansible, AWS, Docker, Kubernetes, GitOps/ArgoCD[cite: 4] -->
-        <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,git,github,linux,nginx,vscode" alt="DevOps & Tools" />
-      </td>
-    </tr>
-  </table>
-</div>
+```mermaid
+flowchart LR
+  A[Upload Notes] --> B[Tesseract OCR]
+  B --> C[spaCy + Gemini]
+  C --> D[Summaries and Q&A]
+```
 
+<a href="https://mca-project-beta.vercel.app/"><img src="https://img.shields.io/badge/Try_Live_Demo-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Study Assistant live demo" /></a>
+</details>
+
+<details>
+<summary><b>🧠 Mental Health Monitor & Stress Detector</b></summary>
 <br>
 
-<!-- 📊 GITHUB STATS -->
-<h3 align="center">📊 GitHub Stats</h3>
+Stress detection and reflection app combining Scikit-learn and TextBlob sentiment analysis with a Gemini-powered chat and Firestore.
+
+<a href="https://github.com/Dhanush596/mental-health-monitor"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github" alt="Mental Health Monitor repository" /></a>
+</details>
+
+## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dhanush596&show_icons=true&theme=radical&count_private=true" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhanush596&layout=compact&theme=radical&hide_border=true" height="150" alt="Top Languages" />
+
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=js,ts,python,java,php,html,css" alt="JavaScript, TypeScript, Python, Java, PHP, HTML, CSS" />
+
+**Web and Databases**<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs,express,flask,mongodb,mysql,sqlite" alt="React, Next.js, Vite, Tailwind, Node.js, Express, Flask, MongoDB, MySQL, SQLite" />
+
+**Cloud and DevOps**<br>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform,ansible,githubactions,linux,nginx,bash,git" alt="AWS, Docker, Kubernetes, Terraform, Ansible, GitHub Actions, Linux, Nginx, Bash, Git" />
+
 </div>
+
+## 🏆 Certifications
+
+- Cloud Computing (Elite GOLD) - VTU
+- Research Methodologies (Elite GOLD)
+- AI-ML virtual internships - Google and AWS via AICTE EduSkills
+- Machine Learning with Python - IBM
+- Advanced Python Programming - Ethnotech Academy
+- HTML5 Application Development - Ethnotech @ SIT
+
+## 🌌 My Contributions in 3D
+
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dhanush596&theme=radical&hide_border=true" height="150" alt="Streak Stats" />
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="100%" />
 </div>
 
-<br>
+## 🐍 Contribution Snake
 
-<!-- 🤝 CONNECT -->
-<h3 align="center">🤝 Connect</h3>
-<p align="center">
-  <a href="https://dhanush-portfolio-ashy.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/dhanush-a-02a806294">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:adhanush596@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dhanush596/Dhanush596/output/github-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/Dhanush596/Dhanush596/output/github-snake.svg" alt="Snake eating my contributions" width="100%" />
+  </picture>
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:06b6d4,100:0f172a&height=120&section=footer" alt="" width="100%" />
+</div>
